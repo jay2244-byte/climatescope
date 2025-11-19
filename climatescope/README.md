@@ -374,7 +374,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 For questions or feedback:
 - Create an issue on GitHub
-- Email: [your-email@example.com]
+- Email: [jaybeedkar@gmail.com]
 
 ---
 
@@ -397,3 +397,4 @@ For questions or feedback:
 ⭐ Star this repo if you find it useful!
 
 </div>
+
